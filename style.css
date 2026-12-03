@@ -1,0 +1,226 @@
+
+/* =================================
+   Y2K CYBER GLITCH THEME
+   Light Blue / Chrome / Retro
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #23445f;
+
+    background:
+        radial-gradient(circle at 15% 20%, #ffffff 0%, transparent 30%),
+        radial-gradient(circle at 85% 80%, #b5eaff 0%, transparent 35%),
+        linear-gradient(135deg, #eafaff, #bdeaff, #d9f5ff);
+}
+
+/* Retro grid background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(#62c9ed22 1px, transparent 1px),
+        linear-gradient(90deg, #62c9ed22 1px, transparent 1px);
+    background-size: 30px 30px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #247ba5;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow:
+        2px 2px #ffb7e8,
+        -2px -2px #8deaff;
+}
+
+/* Forms */
+form {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.75);
+    border: 2px solid #8bdcf5;
+    border-radius: 15px;
+
+    box-shadow:
+        0 0 12px #76d9f5,
+        5px 5px 0 #b5dff5;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+
+    border: 2px solid #91d8f0;
+    border-radius: 8px;
+    background: #f5fcff;
+    color: #315d78;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #32bce9;
+    box-shadow: 0 0 10px #65d8ff;
+}
+
+/* Buttons */
+input[type="submit"],
+button {
+    padding: 11px 25px;
+    border: 2px solid #65c9e9;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #a8e7ff,
+        #e8faff
+    );
+
+    color: #247ba5;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+
+    box-shadow: 3px 3px 0 #78c9e8;
+    transition: 0.2s;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 #ffb7e8;
+    background: #d7f5ff;
+}
+
+/* Links */
+a {
+    color: #168dbb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ec78bb;
+    text-decoration: underline;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    border-collapse: collapse;
+
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 15px #83dfff;
+}
+
+th {
+    background: linear-gradient(135deg, #75d4f3, #b6edff);
+    color: #245675;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #8edaf1;
+    text-align: center;
+}
+
+tr:hover {
+    background: #e2f8ff;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+/* Update button */
+.action-btn {
+    display: inline-block;
+    padding: 9px 20px;
+    margin: 3px;
+
+    border: 2px solid #65c9e9;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #a8e7ff,
+        #e8faff
+    );
+
+    color: #247ba5 !important;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none !important;
+
+    box-shadow: 3px 3px 0 #78c9e8;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 #ffb7e8;
+    background: #d7f5ff;
+}
+
+/* Remove the big form container around Delete */
+table form.action-delete-form {
+    display: inline;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Delete button */
+.action-delete-form .delete-btn {
+    font-family: inherit;
+    font-size: inherit;
+}
